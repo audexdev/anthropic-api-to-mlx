@@ -1,0 +1,19 @@
+[project]
+name = "anthropic-api-to-mlx"
+version = "0.1.0"
+description = "Anthropic-compatible local API server backed by mlx-lm."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "mlx-lm>=0.31.0",
+]
+
+[project.scripts]
+anthropic-api-to-mlx = "anthropic_api_to_mlx.server:main"
+
+[tool.uv]
+package = true
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
